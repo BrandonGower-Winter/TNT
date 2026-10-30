@@ -1,0 +1,12 @@
+argparse
+alive_progress
+Cython
+matplotlib
+numpy
+pandas
+river==0.22.0
+scikit-learn
+scipy
+setuptools
+scikit-posthocs
+capymoa
